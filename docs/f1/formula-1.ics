@@ -9,12 +9,4 @@ DTSTART:20261206T130000Z
 SUMMARY:F1 - Abu Dabi (Carrera)
 UID:f1-2026-23-race@sports-calendar-hub
 END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Evento: F1 - Qatar (Carrera)\nCircuito: Lusail International Circuit\nCiudad: Lusail\nPaís: Qatar\nRonda: 22\nFuente: Jolpica F1
-DTEND:20261129T180000Z
-LOCATION:Lusail International Circuit
-DTSTART:20261129T160000Z
-SUMMARY:F1 - Qatar (Carrera)
-UID:f1-2026-22-race@sports-calendar-hub
-END:VEVENT
 END:VCALENDAR
