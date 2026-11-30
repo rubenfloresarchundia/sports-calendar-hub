@@ -42,14 +42,6 @@ SUMMARY:Dolphins vs Patriots
 UID:nfl-miami-dolphins-401873180@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: Miami Dolphins\nGame: New York Jets at Miami Dolphins\nWeek: 12\nStatus: In Progress\nVenue: Hard Rock Stadium\nBroadcast: CBS\nSource: ESPN NFL scoreboard
-DTEND:20261129T213000Z
-LOCATION:Hard Rock Stadium
-DTSTART:20261129T180000Z
-SUMMARY:Jets vs Dolphins
-UID:nfl-miami-dolphins-401873089@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Buffalo Bills at Miami Dolphins\nWeek: 17\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: CBS\nSource: ESPN NFL scoreboard
 DTEND:20270103T213000Z
 LOCATION:Hard Rock Stadium
