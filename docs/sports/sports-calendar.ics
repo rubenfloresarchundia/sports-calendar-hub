@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Carolina Panthers at Tampa Bay Buccaneers\nWeek: 12\nStatus: Scheduled\nVenue: Raymond James Stadium\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
-DTEND:20261201T044500Z
-LOCATION:Raymond James Stadium
-DTSTART:20261201T011500Z
-SUMMARY:Panthers vs Buccaneers - MNF
-UID:nfl-nfl-estelares-401873094@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Chicago Bears at Miami Dolphins\nWeek: 14\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: CBS\nSource: ESPN NFL scoreboard
 DTEND:20261213T213000Z
 LOCATION:Hard Rock Stadium
@@ -56,6 +48,14 @@ LOCATION:Champions
 DTSTART:20261209T200000Z
 SUMMARY:Arsenal vs Real Madrid (Champ)
 UID:football-real-madrid-champions-575280@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Pittsburgh Steelers at Jacksonville Jaguars\nWeek: 14\nStatus: Scheduled\nVenue: EverBank Stadium\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
+DTEND:20261215T044500Z
+LOCATION:EverBank Stadium
+DTSTART:20261215T011500Z
+SUMMARY:Steelers vs Jaguars - MNF
+UID:nfl-nfl-estelares-401873123@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at Denver Broncos\nWeek: 13\nStatus: Scheduled\nVenue: Empower Field at Mile High\nBroadcast: Fox\nSource: ESPN NFL scoreboard
