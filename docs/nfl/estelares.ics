@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Carolina Panthers at Tampa Bay Buccaneers\nWeek: 12\nStatus: In Progress\nVenue: Raymond James Stadium\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
-DTEND:20261201T044500Z
-LOCATION:Raymond James Stadium
-DTSTART:20261201T011500Z
-SUMMARY:Panthers vs Buccaneers - MNF
-UID:nfl-nfl-estelares-401873094@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 2\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270123T083000Z
 LOCATION:TBD
