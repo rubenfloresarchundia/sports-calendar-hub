@@ -50,6 +50,14 @@ SUMMARY:Arsenal vs Real Madrid (Champ)
 UID:football-real-madrid-champions-575280@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: San Francisco 49ers at Los Angeles Chargers\nWeek: 15\nStatus: Scheduled\nVenue: SoFi Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
+DTEND:20261218T044500Z
+LOCATION:SoFi Stadium
+DTSTART:20261218T011500Z
+SUMMARY:49ers vs Chargers - TNF
+UID:nfl-nfl-estelares-401873124@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Pittsburgh Steelers at Jacksonville Jaguars\nWeek: 14\nStatus: Scheduled\nVenue: EverBank Stadium\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
 DTEND:20261215T044500Z
 LOCATION:EverBank Stadium
@@ -72,13 +80,5 @@ LOCATION:Lambeau Field
 DTSTART:20261214T012000Z
 SUMMARY:Bills vs Packers - SNF
 UID:nfl-nfl-estelares-401873122@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Kansas City Chiefs at Los Angeles Rams\nWeek: 13\nStatus: Scheduled\nVenue: SoFi Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
-DTEND:20261204T044500Z
-LOCATION:SoFi Stadium
-DTSTART:20261204T011500Z
-SUMMARY:Chiefs vs Rams - TNF
-UID:nfl-nfl-estelares-401873096@sports-calendar-hub
 END:VEVENT
 END:VCALENDAR
