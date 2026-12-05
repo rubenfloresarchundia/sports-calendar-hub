@@ -146,7 +146,7 @@ SUMMARY:Bills vs Broncos - Christmas
 UID:nfl-nfl-estelares-401873142@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
+DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
 DTEND:20261229T044500Z
 LOCATION:Ford Field
 DTSTART:20261229T011500Z
