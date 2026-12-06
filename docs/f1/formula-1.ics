@@ -1,12 +1,4 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
-BEGIN:VEVENT
-DESCRIPTION:Evento: F1 - Abu Dabi (Carrera)\nCircuito: Yas Marina Circuit\nCiudad: Abu Dhabi\nPaís: UAE\nRonda: 23\nFuente: Jolpica F1
-DTEND:20261206T150000Z
-LOCATION:Yas Marina Circuit
-DTSTART:20261206T130000Z
-SUMMARY:F1 - Abu Dabi (Carrera)
-UID:f1-2026-23-race@sports-calendar-hub
-END:VEVENT
 END:VCALENDAR
