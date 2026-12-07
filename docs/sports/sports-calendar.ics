@@ -26,12 +26,12 @@ SUMMARY:Cowboys vs Seahawks - MNF
 UID:nfl-nfl-estelares-401873108@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Pittsburgh Steelers\nWeek: 13\nStatus: Scheduled\nVenue: Acrisure Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20261207T045000Z
-LOCATION:Acrisure Stadium
-DTSTART:20261207T012000Z
-SUMMARY:Texans vs Steelers - SNF
-UID:nfl-nfl-estelares-401873107@sports-calendar-hub
+DESCRIPTION:Calendar: NFL Estelares\nGame: Detroit Lions at Minnesota Vikings\nWeek: 15\nStatus: Scheduled\nVenue: U.S. Bank Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
+DTEND:20261221T045000Z
+LOCATION:U.S. Bank Stadium
+DTSTART:20261221T012000Z
+SUMMARY:Lions vs Vikings - SNF
+UID:nfl-nfl-estelares-401873138@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Competition: Real Madrid - Champions League\nHome: Arsenal FC\nAway: Real Madrid CF\nStatus: TIMED\nMatchday: 6\nStage: LEAGUE_STAGE\nSource: football-data.org
@@ -56,14 +56,6 @@ LOCATION:EverBank Stadium
 DTSTART:20261215T011500Z
 SUMMARY:Steelers vs Jaguars - MNF
 UID:nfl-nfl-estelares-401873123@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at Denver Broncos\nWeek: 13\nStatus: Scheduled\nVenue: Empower Field at Mile High\nBroadcast: Fox\nSource: ESPN NFL scoreboard
-DTEND:20261207T003500Z
-LOCATION:Empower Field at Mile High
-DTSTART:20261206T210500Z
-SUMMARY:Dolphins vs Broncos
-UID:nfl-miami-dolphins-401873103@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Green Bay Packers\nWeek: 14\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
