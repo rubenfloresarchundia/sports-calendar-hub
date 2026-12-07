@@ -194,14 +194,6 @@ SUMMARY:Patriots vs Chiefs - MNF
 UID:nfl-nfl-estelares-401873139@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Pittsburgh Steelers\nWeek: 13\nStatus: Scheduled\nVenue: Acrisure Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20261207T045000Z
-LOCATION:Acrisure Stadium
-DTSTART:20261207T012000Z
-SUMMARY:Texans vs Steelers - SNF
-UID:nfl-nfl-estelares-401873107@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270117T083000Z
 LOCATION:TBD

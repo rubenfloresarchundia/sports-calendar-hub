@@ -10,14 +10,6 @@ SUMMARY:Bears vs Dolphins
 UID:nfl-miami-dolphins-401873111@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at Denver Broncos\nWeek: 13\nStatus: Scheduled\nVenue: Empower Field at Mile High\nBroadcast: Fox\nSource: ESPN NFL scoreboard
-DTEND:20261207T003500Z
-LOCATION:Empower Field at Mile High
-DTSTART:20261206T210500Z
-SUMMARY:Dolphins vs Broncos
-UID:nfl-miami-dolphins-401873103@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at Green Bay Packers\nWeek: 15\nStatus: Scheduled\nVenue: Lambeau Field\nBroadcast: Fox\nSource: ESPN NFL scoreboard
 DTEND:20261220T213000Z
 LOCATION:Lambeau Field
