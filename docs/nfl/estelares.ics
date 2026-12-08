@@ -122,14 +122,6 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872920@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Dallas Cowboys at Seattle Seahawks\nWeek: 13\nStatus: In Progress\nVenue: Lumen Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
-DTEND:20261208T044500Z
-LOCATION:Lumen Field
-DTSTART:20261208T011500Z
-SUMMARY:Cowboys vs Seahawks - MNF
-UID:nfl-nfl-estelares-401873108@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270117T083000Z
 LOCATION:TBD
