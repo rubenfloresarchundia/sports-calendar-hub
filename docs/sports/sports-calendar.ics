@@ -18,12 +18,12 @@ SUMMARY:Vikings vs Patriots - TNF
 UID:nfl-nfl-estelares-401873109@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Dallas Cowboys at Seattle Seahawks\nWeek: 13\nStatus: Scheduled\nVenue: Lumen Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
-DTEND:20261208T044500Z
-LOCATION:Lumen Field
-DTSTART:20261208T011500Z
-SUMMARY:Cowboys vs Seahawks - MNF
-UID:nfl-nfl-estelares-401873108@sports-calendar-hub
+DESCRIPTION:Calendar: NFL Estelares\nGame: New England Patriots at Kansas City Chiefs\nWeek: 15\nStatus: Scheduled\nVenue: Arrowhead Stadium\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
+DTEND:20261222T044500Z
+LOCATION:Arrowhead Stadium
+DTSTART:20261222T011500Z
+SUMMARY:Patriots vs Chiefs - MNF
+UID:nfl-nfl-estelares-401873139@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Detroit Lions at Minnesota Vikings\nWeek: 15\nStatus: Scheduled\nVenue: U.S. Bank Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
