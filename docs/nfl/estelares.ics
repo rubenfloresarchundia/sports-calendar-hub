@@ -50,14 +50,6 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872921@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Minnesota Vikings at New England Patriots\nWeek: 14\nStatus: Scheduled\nVenue: Gillette Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
-DTEND:20261211T044500Z
-LOCATION:Gillette Stadium
-DTSTART:20261211T011500Z
-SUMMARY:Vikings vs Patriots - TNF
-UID:nfl-nfl-estelares-401873109@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270118T083000Z
 LOCATION:TBD
