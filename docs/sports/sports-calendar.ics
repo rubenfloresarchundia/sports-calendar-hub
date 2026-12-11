@@ -10,14 +10,6 @@ SUMMARY:Bears vs Dolphins
 UID:nfl-miami-dolphins-401873111@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Minnesota Vikings at New England Patriots\nWeek: 14\nStatus: Scheduled\nVenue: Gillette Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
-DTEND:20261211T044500Z
-LOCATION:Gillette Stadium
-DTSTART:20261211T011500Z
-SUMMARY:Vikings vs Patriots - TNF
-UID:nfl-nfl-estelares-401873109@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: New England Patriots at Kansas City Chiefs\nWeek: 15\nStatus: Scheduled\nVenue: Arrowhead Stadium\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
 DTEND:20261222T044500Z
 LOCATION:Arrowhead Stadium
@@ -48,6 +40,14 @@ LOCATION:EverBank Stadium
 DTSTART:20261215T011500Z
 SUMMARY:Steelers vs Jaguars - MNF
 UID:nfl-nfl-estelares-401873123@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Philadelphia Eagles\nWeek: 16\nStatus: Scheduled\nVenue: Lincoln Financial Field\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
+DTEND:20261225T044500Z
+LOCATION:Lincoln Financial Field
+DTSTART:20261225T011500Z
+SUMMARY:Texans vs Eagles - TNF
+UID:nfl-nfl-estelares-401873140@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Green Bay Packers\nWeek: 14\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
