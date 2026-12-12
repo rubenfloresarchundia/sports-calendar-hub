@@ -18,6 +18,14 @@ SUMMARY:Patriots vs Chiefs - MNF
 UID:nfl-nfl-estelares-401873139@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Los Angeles Rams at Seattle Seahawks\nWeek: 16\nStatus: Scheduled\nVenue: Lumen Field\nCategory: Christmas\nBroadcast: Fox\nSource: ESPN NFL scoreboard
+DTEND:20261226T044500Z
+LOCATION:Lumen Field
+DTSTART:20261226T011500Z
+SUMMARY:Rams vs Seahawks - Christmas
+UID:nfl-nfl-estelares-401873143@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Detroit Lions at Minnesota Vikings\nWeek: 15\nStatus: Scheduled\nVenue: U.S. Bank Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
 DTEND:20261221T045000Z
 LOCATION:U.S. Bank Stadium
@@ -26,12 +34,28 @@ SUMMARY:Lions vs Vikings - SNF
 UID:nfl-nfl-estelares-401873138@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Denver Broncos\nWeek: 16\nStatus: Scheduled\nVenue: Empower Field at Mile High\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
+DTEND:20261226T010000Z
+LOCATION:Empower Field at Mile High
+DTSTART:20261225T213000Z
+SUMMARY:Bills vs Broncos - Christmas
+UID:nfl-nfl-estelares-401873142@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: San Francisco 49ers at Los Angeles Chargers\nWeek: 15\nStatus: Scheduled\nVenue: SoFi Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
 DTEND:20261218T044500Z
 LOCATION:SoFi Stadium
 DTSTART:20261218T011500Z
 SUMMARY:49ers vs Chargers - TNF
 UID:nfl-nfl-estelares-401873124@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Green Bay Packers at Chicago Bears\nWeek: 16\nStatus: Scheduled\nVenue: Soldier Field\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
+DTEND:20261225T213000Z
+LOCATION:Soldier Field
+DTSTART:20261225T180000Z
+SUMMARY:Packers vs Bears - Christmas
+UID:nfl-nfl-estelares-401873141@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Pittsburgh Steelers at Jacksonville Jaguars\nWeek: 14\nStatus: Scheduled\nVenue: EverBank Stadium\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
