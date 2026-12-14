@@ -210,7 +210,7 @@ SUMMARY:Super Bowl
 UID:nfl-nfl-estelares-401873270@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Green Bay Packers\nWeek: 14\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
+DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Green Bay Packers\nWeek: 14\nStatus: In Progress\nVenue: Lambeau Field\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
 DTEND:20261214T045000Z
 LOCATION:Lambeau Field
 DTSTART:20261214T012000Z
