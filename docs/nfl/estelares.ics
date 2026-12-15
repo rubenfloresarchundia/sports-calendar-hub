@@ -138,14 +138,6 @@ SUMMARY:Giants vs Lions - MNF
 UID:nfl-nfl-estelares-401873155@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Pittsburgh Steelers at Jacksonville Jaguars\nWeek: 14\nStatus: Scheduled\nVenue: EverBank Stadium\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
-DTEND:20261215T044500Z
-LOCATION:EverBank Stadium
-DTSTART:20261215T011500Z
-SUMMARY:Steelers vs Jaguars - MNF
-UID:nfl-nfl-estelares-401873123@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Philadelphia Eagles at San Francisco 49ers\nWeek: 17\nStatus: Scheduled\nVenue: Levi's Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
 DTEND:20270104T045000Z
 LOCATION:Levi's Stadium
@@ -208,13 +200,5 @@ LOCATION:SoFi Stadium
 DTSTART:20270214T233000Z
 SUMMARY:Super Bowl
 UID:nfl-nfl-estelares-401873270@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Green Bay Packers\nWeek: 14\nStatus: In Progress\nVenue: Lambeau Field\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20261214T045000Z
-LOCATION:Lambeau Field
-DTSTART:20261214T012000Z
-SUMMARY:Bills vs Packers - SNF
-UID:nfl-nfl-estelares-401873122@sports-calendar-hub
 END:VEVENT
 END:VCALENDAR
