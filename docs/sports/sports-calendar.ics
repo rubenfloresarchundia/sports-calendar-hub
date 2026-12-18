@@ -18,6 +18,14 @@ SUMMARY:Rams vs Seahawks - Christmas
 UID:nfl-nfl-estelares-401873143@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Baltimore Ravens at Cincinnati Bengals\nWeek: 17\nStatus: Scheduled\nVenue: Paycor Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
+DTEND:20270101T044500Z
+LOCATION:Paycor Stadium
+DTSTART:20270101T011500Z
+SUMMARY:Ravens vs Bengals - TNF
+UID:nfl-nfl-estelares-401873156@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Detroit Lions at Minnesota Vikings\nWeek: 15\nStatus: Scheduled\nVenue: U.S. Bank Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
 DTEND:20261221T045000Z
 LOCATION:U.S. Bank Stadium
@@ -32,14 +40,6 @@ LOCATION:Empower Field at Mile High
 DTSTART:20261225T213000Z
 SUMMARY:Bills vs Broncos - Christmas
 UID:nfl-nfl-estelares-401873142@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: San Francisco 49ers at Los Angeles Chargers\nWeek: 15\nStatus: Scheduled\nVenue: SoFi Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
-DTEND:20261218T044500Z
-LOCATION:SoFi Stadium
-DTSTART:20261218T011500Z
-SUMMARY:49ers vs Chargers - TNF
-UID:nfl-nfl-estelares-401873124@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
