@@ -74,14 +74,6 @@ SUMMARY:Ravens vs Bengals - TNF
 UID:nfl-nfl-estelares-401873156@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: San Francisco 49ers at Los Angeles Chargers\nWeek: 15\nStatus: Scheduled\nVenue: SoFi Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
-DTEND:20261218T044500Z
-LOCATION:SoFi Stadium
-DTSTART:20261218T011500Z
-SUMMARY:49ers vs Chargers - TNF
-UID:nfl-nfl-estelares-401873124@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Green Bay Packers\nWeek: 17\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
 DTEND:20270105T044500Z
 LOCATION:Lambeau Field
