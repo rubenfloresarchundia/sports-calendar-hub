@@ -10,14 +10,6 @@ SUMMARY:Dolphins vs Patriots
 UID:nfl-miami-dolphins-401873180@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at Green Bay Packers\nWeek: 15\nStatus: Scheduled\nVenue: Lambeau Field\nBroadcast: Fox\nSource: ESPN NFL scoreboard
-DTEND:20261220T213000Z
-LOCATION:Lambeau Field
-DTSTART:20261220T180000Z
-SUMMARY:Dolphins vs Packers
-UID:nfl-miami-dolphins-401873133@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Los Angeles Chargers at Miami Dolphins\nWeek: 16\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: Fox\nSource: ESPN NFL scoreboard
 DTEND:20261227T213000Z
 LOCATION:Hard Rock Stadium

@@ -10,14 +10,6 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872916@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Detroit Lions at Minnesota Vikings\nWeek: 15\nStatus: Scheduled\nVenue: U.S. Bank Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20261221T045000Z
-LOCATION:U.S. Bank Stadium
-DTSTART:20261221T012000Z
-SUMMARY:Lions vs Vikings - SNF
-UID:nfl-nfl-estelares-401873138@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270117T083000Z
 LOCATION:TBD
