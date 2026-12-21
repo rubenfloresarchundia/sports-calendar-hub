@@ -26,14 +26,6 @@ SUMMARY:Ravens vs Bengals - TNF
 UID:nfl-nfl-estelares-401873156@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Detroit Lions at Minnesota Vikings\nWeek: 15\nStatus: Scheduled\nVenue: U.S. Bank Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20261221T045000Z
-LOCATION:U.S. Bank Stadium
-DTSTART:20261221T012000Z
-SUMMARY:Lions vs Vikings - SNF
-UID:nfl-nfl-estelares-401873138@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Denver Broncos\nWeek: 16\nStatus: Scheduled\nVenue: Empower Field at Mile High\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
 DTEND:20261226T010000Z
 LOCATION:Empower Field at Mile High
@@ -74,12 +66,12 @@ SUMMARY:Texans vs Eagles - TNF
 UID:nfl-nfl-estelares-401873140@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at Green Bay Packers\nWeek: 15\nStatus: Scheduled\nVenue: Lambeau Field\nBroadcast: Fox\nSource: ESPN NFL scoreboard
-DTEND:20261220T213000Z
-LOCATION:Lambeau Field
-DTSTART:20261220T180000Z
-SUMMARY:Dolphins vs Packers
-UID:nfl-miami-dolphins-401873133@sports-calendar-hub
+DESCRIPTION:Calendar: NFL Estelares\nGame: Philadelphia Eagles at San Francisco 49ers\nWeek: 17\nStatus: Scheduled\nVenue: Levi's Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
+DTEND:20270104T045000Z
+LOCATION:Levi's Stadium
+DTSTART:20270104T012000Z
+SUMMARY:Eagles vs 49ers - SNF
+UID:nfl-nfl-estelares-401873170@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Los Angeles Chargers at Miami Dolphins\nWeek: 16\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: Fox\nSource: ESPN NFL scoreboard
@@ -88,5 +80,13 @@ LOCATION:Hard Rock Stadium
 DTSTART:20261227T180000Z
 SUMMARY:Chargers vs Dolphins
 UID:nfl-miami-dolphins-401873150@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: Miami Dolphins\nGame: Buffalo Bills at Miami Dolphins\nWeek: 17\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: CBS\nSource: ESPN NFL scoreboard
+DTEND:20270103T213000Z
+LOCATION:Hard Rock Stadium
+DTSTART:20270103T180000Z
+SUMMARY:Bills vs Dolphins
+UID:nfl-miami-dolphins-401873161@sports-calendar-hub
 END:VEVENT
 END:VCALENDAR
