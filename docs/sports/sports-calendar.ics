@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: New England Patriots at Kansas City Chiefs\nWeek: 15\nStatus: Scheduled\nVenue: Arrowhead Stadium\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
-DTEND:20261222T044500Z
-LOCATION:Arrowhead Stadium
-DTSTART:20261222T011500Z
-SUMMARY:Patriots vs Chiefs - MNF
-UID:nfl-nfl-estelares-401873139@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Los Angeles Rams at Seattle Seahawks\nWeek: 16\nStatus: Scheduled\nVenue: Lumen Field\nCategory: Christmas\nBroadcast: Fox\nSource: ESPN NFL scoreboard
 DTEND:20261226T044500Z
 LOCATION:Lumen Field
@@ -64,6 +56,14 @@ LOCATION:Lincoln Financial Field
 DTSTART:20261225T011500Z
 SUMMARY:Texans vs Eagles - TNF
 UID:nfl-nfl-estelares-401873140@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Green Bay Packers\nWeek: 17\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
+DTEND:20270105T044500Z
+LOCATION:Lambeau Field
+DTSTART:20270105T011500Z
+SUMMARY:Texans vs Packers - MNF
+UID:nfl-nfl-estelares-401873171@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Philadelphia Eagles at San Francisco 49ers\nWeek: 17\nStatus: Scheduled\nVenue: Levi's Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
