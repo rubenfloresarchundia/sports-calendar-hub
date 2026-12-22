@@ -146,14 +146,6 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872917@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: New England Patriots at Kansas City Chiefs\nWeek: 15\nStatus: Scheduled\nVenue: Arrowhead Stadium\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
-DTEND:20261222T044500Z
-LOCATION:Arrowhead Stadium
-DTSTART:20261222T011500Z
-SUMMARY:Patriots vs Chiefs - MNF
-UID:nfl-nfl-estelares-401873139@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270117T083000Z
 LOCATION:TBD
