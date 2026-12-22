@@ -10,6 +10,14 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872916@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Denver Broncos at New England Patriots\nWeek: 17\nStatus: Scheduled\nVenue: Gillette Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
+DTEND:20270104T045000Z
+LOCATION:Gillette Stadium
+DTSTART:20270104T012000Z
+SUMMARY:Broncos vs Patriots - SNF
+UID:nfl-nfl-estelares-401873157@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270117T083000Z
 LOCATION:TBD
@@ -120,14 +128,6 @@ LOCATION:Ford Field
 DTSTART:20261229T011500Z
 SUMMARY:Giants vs Lions - MNF
 UID:nfl-nfl-estelares-401873155@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Philadelphia Eagles at San Francisco 49ers\nWeek: 17\nStatus: Scheduled\nVenue: Levi's Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20270104T045000Z
-LOCATION:Levi's Stadium
-DTSTART:20270104T012000Z
-SUMMARY:Eagles vs 49ers - SNF
-UID:nfl-nfl-estelares-401873170@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
