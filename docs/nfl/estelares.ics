@@ -26,14 +26,6 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872912@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Philadelphia Eagles\nWeek: 16\nStatus: Scheduled\nVenue: Lincoln Financial Field\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
-DTEND:20261225T044500Z
-LOCATION:Lincoln Financial Field
-DTSTART:20261225T011500Z
-SUMMARY:Texans vs Eagles - TNF
-UID:nfl-nfl-estelares-401873140@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 2\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270124T083000Z
 LOCATION:TBD
