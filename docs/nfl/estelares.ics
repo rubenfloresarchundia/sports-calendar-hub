@@ -146,7 +146,7 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872913@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Green Bay Packers at Chicago Bears\nWeek: 16\nStatus: Scheduled\nVenue: Soldier Field\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
+DESCRIPTION:Calendar: NFL Estelares\nGame: Green Bay Packers at Chicago Bears\nWeek: 16\nStatus: In Progress\nVenue: Soldier Field\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
 DTEND:20261225T213000Z
 LOCATION:Soldier Field
 DTSTART:20261225T180000Z
