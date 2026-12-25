@@ -42,14 +42,6 @@ SUMMARY:Giants vs Lions - MNF
 UID:nfl-nfl-estelares-401873155@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Green Bay Packers at Chicago Bears\nWeek: 16\nStatus: Scheduled\nVenue: Soldier Field\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
-DTEND:20261225T213000Z
-LOCATION:Soldier Field
-DTSTART:20261225T180000Z
-SUMMARY:Packers vs Bears - Christmas
-UID:nfl-nfl-estelares-401873141@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Jacksonville Jaguars at Dallas Cowboys\nWeek: 16\nStatus: Scheduled\nVenue: AT&T Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
 DTEND:20261228T045000Z
 LOCATION:AT&T Stadium
