@@ -10,6 +10,22 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872916@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 3\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
+DTEND:20270131T083000Z
+LOCATION:TBD
+DTSTART:20270131T050000Z
+SUMMARY:NFL Estelares - TBD
+UID:nfl-nfl-estelares-401872920@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
+DTEND:20270118T083000Z
+LOCATION:TBD
+DTSTART:20270118T050000Z
+SUMMARY:NFL Estelares - TBD
+UID:nfl-nfl-estelares-401872915@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Denver Broncos at New England Patriots\nWeek: 17\nStatus: Scheduled\nVenue: Gillette Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
 DTEND:20270104T045000Z
 LOCATION:Gillette Stadium
@@ -23,39 +39,7 @@ DTEND:20270117T083000Z
 LOCATION:TBD
 DTSTART:20270117T050000Z
 SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872912@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 2\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
-DTEND:20270124T083000Z
-LOCATION:TBD
-DTSTART:20270124T050000Z
-SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872919@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 3\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
-DTEND:20270131T083000Z
-LOCATION:TBD
-DTSTART:20270131T050000Z
-SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872921@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
-DTEND:20270118T083000Z
-LOCATION:TBD
-DTSTART:20270118T050000Z
-SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872915@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Los Angeles Rams at Seattle Seahawks\nWeek: 16\nStatus: Scheduled\nVenue: Lumen Field\nCategory: Christmas\nBroadcast: Fox\nSource: ESPN NFL scoreboard
-DTEND:20261226T044500Z
-LOCATION:Lumen Field
-DTSTART:20261226T011500Z
-SUMMARY:Rams vs Seahawks - Christmas
-UID:nfl-nfl-estelares-401873143@sports-calendar-hub
+UID:nfl-nfl-estelares-401872914@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Baltimore Ravens at Cincinnati Bengals\nWeek: 17\nStatus: Scheduled\nVenue: Paycor Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
@@ -64,6 +48,38 @@ LOCATION:Paycor Stadium
 DTSTART:20270101T011500Z
 SUMMARY:Ravens vs Bengals - TNF
 UID:nfl-nfl-estelares-401873156@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
+DTEND:20270117T083000Z
+LOCATION:TBD
+DTSTART:20270117T050000Z
+SUMMARY:NFL Estelares - TBD
+UID:nfl-nfl-estelares-401872913@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
+DTEND:20261229T044500Z
+LOCATION:Ford Field
+DTSTART:20261229T011500Z
+SUMMARY:Giants vs Lions - MNF
+UID:nfl-nfl-estelares-401873155@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
+DTEND:20270117T083000Z
+LOCATION:TBD
+DTSTART:20270117T050000Z
+SUMMARY:NFL Estelares - TBD
+UID:nfl-nfl-estelares-401872912@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: Jacksonville Jaguars at Dallas Cowboys\nWeek: 16\nStatus: Scheduled\nVenue: AT&T Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
+DTEND:20261228T045000Z
+LOCATION:AT&T Stadium
+DTSTART:20261228T012000Z
+SUMMARY:Jaguars vs Cowboys - SNF
+UID:nfl-nfl-estelares-401873154@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Green Bay Packers\nWeek: 17\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
@@ -82,6 +98,30 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872911@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 4\nStatus: Scheduled\nVenue: SoFi Stadium\nCategory: Playoffs / Super Bowl\nBroadcast: ESPN\, ABC\, Disney+\nSource: ESPN NFL scoreboard
+DTEND:20270215T030000Z
+LOCATION:SoFi Stadium
+DTSTART:20270214T233000Z
+SUMMARY:Super Bowl
+UID:nfl-nfl-estelares-401873270@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
+DTEND:20270116T083000Z
+LOCATION:TBD
+DTSTART:20270116T050000Z
+SUMMARY:NFL Estelares - TBD
+UID:nfl-nfl-estelares-401872910@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 2\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
+DTEND:20270124T083000Z
+LOCATION:TBD
+DTSTART:20270124T050000Z
+SUMMARY:NFL Estelares - TBD
+UID:nfl-nfl-estelares-401872919@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 2\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270124T083000Z
 LOCATION:TBD
@@ -95,39 +135,7 @@ DTEND:20270131T083000Z
 LOCATION:TBD
 DTSTART:20270131T050000Z
 SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872920@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
-DTEND:20270117T083000Z
-LOCATION:TBD
-DTSTART:20270117T050000Z
-SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872914@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Denver Broncos\nWeek: 16\nStatus: Scheduled\nVenue: Empower Field at Mile High\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
-DTEND:20261226T010000Z
-LOCATION:Empower Field at Mile High
-DTSTART:20261225T213000Z
-SUMMARY:Bills vs Broncos - Christmas
-UID:nfl-nfl-estelares-401873142@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
-DTEND:20261229T044500Z
-LOCATION:Ford Field
-DTSTART:20261229T011500Z
-SUMMARY:Giants vs Lions - MNF
-UID:nfl-nfl-estelares-401873155@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
-DTEND:20270116T083000Z
-LOCATION:TBD
-DTSTART:20270116T050000Z
-SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872910@sports-calendar-hub
+UID:nfl-nfl-estelares-401872921@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 2\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
@@ -136,37 +144,5 @@ LOCATION:TBD
 DTSTART:20270123T050000Z
 SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872917@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
-DTEND:20270117T083000Z
-LOCATION:TBD
-DTSTART:20270117T050000Z
-SUMMARY:NFL Estelares - TBD
-UID:nfl-nfl-estelares-401872913@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Green Bay Packers at Chicago Bears\nWeek: 16\nStatus: In Progress\nVenue: Soldier Field\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
-DTEND:20261225T213000Z
-LOCATION:Soldier Field
-DTSTART:20261225T180000Z
-SUMMARY:Packers vs Bears - Christmas
-UID:nfl-nfl-estelares-401873141@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Jacksonville Jaguars at Dallas Cowboys\nWeek: 16\nStatus: Scheduled\nVenue: AT&T Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20261228T045000Z
-LOCATION:AT&T Stadium
-DTSTART:20261228T012000Z
-SUMMARY:Jaguars vs Cowboys - SNF
-UID:nfl-nfl-estelares-401873154@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 4\nStatus: Scheduled\nVenue: SoFi Stadium\nCategory: Playoffs / Super Bowl\nBroadcast: ESPN\, ABC\, Disney+\nSource: ESPN NFL scoreboard
-DTEND:20270215T030000Z
-LOCATION:SoFi Stadium
-DTSTART:20270214T233000Z
-SUMMARY:Super Bowl
-UID:nfl-nfl-estelares-401873270@sports-calendar-hub
 END:VEVENT
 END:VCALENDAR
