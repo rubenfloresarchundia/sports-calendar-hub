@@ -10,28 +10,12 @@ SUMMARY:Broncos vs Patriots - SNF
 UID:nfl-nfl-estelares-401873157@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Los Angeles Rams at Seattle Seahawks\nWeek: 16\nStatus: Scheduled\nVenue: Lumen Field\nCategory: Christmas\nBroadcast: Fox\nSource: ESPN NFL scoreboard
-DTEND:20261226T044500Z
-LOCATION:Lumen Field
-DTSTART:20261226T011500Z
-SUMMARY:Rams vs Seahawks - Christmas
-UID:nfl-nfl-estelares-401873143@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Baltimore Ravens at Cincinnati Bengals\nWeek: 17\nStatus: Scheduled\nVenue: Paycor Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
 DTEND:20270101T044500Z
 LOCATION:Paycor Stadium
 DTSTART:20270101T011500Z
 SUMMARY:Ravens vs Bengals - TNF
 UID:nfl-nfl-estelares-401873156@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Buffalo Bills at Denver Broncos\nWeek: 16\nStatus: Scheduled\nVenue: Empower Field at Mile High\nCategory: Christmas\nBroadcast: Netflix\nSource: ESPN NFL scoreboard
-DTEND:20261226T010000Z
-LOCATION:Empower Field at Mile High
-DTSTART:20261225T213000Z
-SUMMARY:Bills vs Broncos - Christmas
-UID:nfl-nfl-estelares-401873142@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
