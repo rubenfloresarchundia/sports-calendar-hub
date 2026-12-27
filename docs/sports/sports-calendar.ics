@@ -42,14 +42,6 @@ SUMMARY:Texans vs Packers - MNF
 UID:nfl-nfl-estelares-401873171@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: Miami Dolphins\nGame: Los Angeles Chargers at Miami Dolphins\nWeek: 16\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: Fox\nSource: ESPN NFL scoreboard
-DTEND:20261227T213000Z
-LOCATION:Hard Rock Stadium
-DTSTART:20261227T180000Z
-SUMMARY:Chargers vs Dolphins
-UID:nfl-miami-dolphins-401873150@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at New England Patriots\nWeek: 18\nStatus: Scheduled\nVenue: Gillette Stadium\nSource: ESPN NFL scoreboard
 DTEND:20270110T083000Z
 LOCATION:Gillette Stadium
