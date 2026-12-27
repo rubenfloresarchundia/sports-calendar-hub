@@ -50,6 +50,14 @@ SUMMARY:Chargers vs Dolphins
 UID:nfl-miami-dolphins-401873150@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at New England Patriots\nWeek: 18\nStatus: Scheduled\nVenue: Gillette Stadium\nSource: ESPN NFL scoreboard
+DTEND:20270110T083000Z
+LOCATION:Gillette Stadium
+DTSTART:20270110T050000Z
+SUMMARY:Dolphins vs Patriots
+UID:nfl-miami-dolphins-401873180@sports-calendar-hub
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Buffalo Bills at Miami Dolphins\nWeek: 17\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: CBS\nSource: ESPN NFL scoreboard
 DTEND:20270103T213000Z
 LOCATION:Hard Rock Stadium
