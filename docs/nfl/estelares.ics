@@ -58,14 +58,6 @@ SUMMARY:NFL Estelares - TBD
 UID:nfl-nfl-estelares-401872913@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
-DTEND:20261229T044500Z
-LOCATION:Ford Field
-DTSTART:20261229T011500Z
-SUMMARY:Giants vs Lions - MNF
-UID:nfl-nfl-estelares-401873155@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: TBD at TBD\nWeek: 1\nStatus: Scheduled\nVenue: TBD\nCategory: Playoffs\nSource: ESPN NFL scoreboard
 DTEND:20270117T083000Z
 LOCATION:TBD
