@@ -18,14 +18,6 @@ SUMMARY:Ravens vs Bengals - TNF
 UID:nfl-nfl-estelares-401873156@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: New York Giants at Detroit Lions\nWeek: 16\nStatus: Scheduled\nVenue: Ford Field\nCategory: MNF\nBroadcast: ESPN\, ABC\nSource: ESPN NFL scoreboard
-DTEND:20261229T044500Z
-LOCATION:Ford Field
-DTSTART:20261229T011500Z
-SUMMARY:Giants vs Lions - MNF
-UID:nfl-nfl-estelares-401873155@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Green Bay Packers\nWeek: 17\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
 DTEND:20270105T044500Z
 LOCATION:Lambeau Field
