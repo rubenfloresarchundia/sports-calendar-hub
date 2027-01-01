@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Denver Broncos at New England Patriots\nWeek: 17\nStatus: Scheduled\nVenue: Gillette Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
-DTEND:20270104T045000Z
+DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at New England Patriots\nWeek: 18\nStatus: Scheduled\nVenue: Gillette Stadium\nSource: ESPN NFL scoreboard
+DTEND:20270110T083000Z
 LOCATION:Gillette Stadium
-DTSTART:20270104T012000Z
-SUMMARY:Broncos vs Patriots - SNF
-UID:nfl-nfl-estelares-401873157@sports-calendar-hub
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Calendar: NFL Estelares\nGame: Baltimore Ravens at Cincinnati Bengals\nWeek: 17\nStatus: Scheduled\nVenue: Paycor Stadium\nCategory: TNF\nBroadcast: Prime Video\nSource: ESPN NFL scoreboard
-DTEND:20270101T044500Z
-LOCATION:Paycor Stadium
-DTSTART:20270101T011500Z
-SUMMARY:Ravens vs Bengals - TNF
-UID:nfl-nfl-estelares-401873156@sports-calendar-hub
+DTSTART:20270110T050000Z
+SUMMARY:Dolphins vs Patriots
+UID:nfl-miami-dolphins-401873180@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: NFL Estelares\nGame: Houston Texans at Green Bay Packers\nWeek: 17\nStatus: Scheduled\nVenue: Lambeau Field\nCategory: MNF\nBroadcast: ESPN\nSource: ESPN NFL scoreboard
@@ -26,12 +18,12 @@ SUMMARY:Texans vs Packers - MNF
 UID:nfl-nfl-estelares-401873171@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Calendar: Miami Dolphins\nGame: Miami Dolphins at New England Patriots\nWeek: 18\nStatus: Scheduled\nVenue: Gillette Stadium\nSource: ESPN NFL scoreboard
-DTEND:20270110T083000Z
+DESCRIPTION:Calendar: NFL Estelares\nGame: Denver Broncos at New England Patriots\nWeek: 17\nStatus: Scheduled\nVenue: Gillette Stadium\nCategory: SNF\nBroadcast: NBC\nSource: ESPN NFL scoreboard
+DTEND:20270104T045000Z
 LOCATION:Gillette Stadium
-DTSTART:20270110T050000Z
-SUMMARY:Dolphins vs Patriots
-UID:nfl-miami-dolphins-401873180@sports-calendar-hub
+DTSTART:20270104T012000Z
+SUMMARY:Broncos vs Patriots - SNF
+UID:nfl-nfl-estelares-401873157@sports-calendar-hub
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Calendar: Miami Dolphins\nGame: Buffalo Bills at Miami Dolphins\nWeek: 17\nStatus: Scheduled\nVenue: Hard Rock Stadium\nBroadcast: CBS\nSource: ESPN NFL scoreboard
